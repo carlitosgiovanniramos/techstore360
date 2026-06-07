@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter build *)",
+      "Bash(ls \"C:\\\\Android\\\\Sdk\\\\ndk\\\\\" 2>&1)",
+      "Read(//c/Android/Sdk/**)",
+      "Bash(npm run *)"
+    ]
+  }
+}

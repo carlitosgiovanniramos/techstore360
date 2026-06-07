@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421715800161",
+    "project_id": "proyecto-distribuidas-bp",
+    "storage_bucket": "proyecto-distribuidas-bp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421715800161:android:8512e7591aea3cb7c27a20",
+        "android_client_info": {
+          "package_name": "com.company.appdistribuidas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWdHUBKek-dbS6hhdb2gvoQ0Oou6cfgzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
